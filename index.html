@@ -12,8 +12,7 @@
     />
     <title>Document</title>
   </head>
-
-  <body>
+  <body class="body-style" id="bodyId">
     <header class="header_div_taille">
       <div class="alignement_header">
         <div class="logo_div">
@@ -31,355 +30,611 @@
             class="bandeau"
           />
         </div>
+        <div>
+          <button id="boutonId" onclick="dark();"> Dark Mode </button>
+          <button id="boutonCarte" onclick="page('Carte');">Jeu de Cartes</button>
+          <button id="boutonHome" onclick="page('home');">Accueil</button>
+        </div>
       </div>
     </header>
 
     <main>
-      <div>
+      <div class="vue active" id="home">
         <div>
-          <h2 class="perso_text lobster-two-bold">Jeu</h2>
-        </div>
-        <div class="Jeu_présentation">
-          <h3 class="text_présentation lobster-two-regular">JRPG</h3>
-          <h3 class="text_présentation lobster-two-regular"> Sortie: 2003 (Remastered 2023)</h3>
-          <h3 class="text_présentation lobster-two-regular">1-4 Joueur(s)</h3>
-          <h3 class="text_présentation lobster-two-regular">80 heures</h3>
-        </div>
-
-        <div class="images_présentation">
-          <div class="bandai_div">
-            <img
-              src="Imagesjeu/bandai_namco_logo_freelogovectors.net_.png"
-              alt="logo Bandai Namco"
-              class="bandai"
-            />
+          <div>
+            <h2 class="perso_text lobster-two-bold">Jeu</h2>
           </div>
-          <div class="Icon_div">
-            <img src="Imagesjeu/ICON 2.png"alt="ICONS" class="Icon" />
+          <div class="Jeu_présentation">
+            <h3 class="text_présentation lobster-two-regular" >JRPG</h3>
+            <h3 class="text_présentation lobster-two-regular"> Sortie: 2003 (Remastered 2023)</h3>
+            <h3 class="text_présentation lobster-two-regular">1-4 Joueur(s)</h3>
+            <h3 class="text_présentation lobster-two-regular">80 heures</h3>
           </div>
 
-          <div class="consoles_div">
-            <img
-              src="Imagesjeu/logo consoles.png"
-              alt="Consoles"
-              class="consoles"
-            />
-          </div>
-        </div>
-      </div>
-      <div class="div_taille_résumé">
-        <div>
-          <h2 class="perso_text lobster-two-bold">Résumé</h2>
-        </div>
-        <div>
-          <div class="div_texte">
-            <h3 class="text_résumé_centrage texte2 lobster-two-regular">
-              Le monde de Sylvarant connaît une lente agonie : la Mana, source
-              d'énergie essentielle à la vie comme à la magie, se tarit
-              inexorablement.
-            </h3>
-          </div>
-          <div class="div_texte">
-            <h3 class="text_résumé_centrage texte2 lobster-two-regular">
-              Alors que le peuple endure les affres de la famine et de la
-              misère, tous les regards se tournent vers l'Élue, seule capable
-              d'inverser cette tragique destinée en accomplissant le Voyage de
-              la Régénération du Monde.
-            </h3>
-          </div>
-          <div class="div_texte">
-            <h3 class="text_résumé_centrage texte2 lobster-two-regular">
-              Désignés pour aider l'Élue à éveiller les Invocations, Lloyd
-              Irving et ses amis vont bientôt découvrir que leurs actes vont
-              également influencer le destin d'un autre monde…
-            </h3>
-          </div>
-        </div>
-      </div>
-      <div class="div_taille_trailer" >
-        <div>
-          <h2 class="perso_text lobster-two-bold"> Trailer </h2>
-        </div>
-        <div class="grande_div_trailer">
-         <div class="vidéo_trailer_div">
-           <iframe width="560" height="315" src="https://www.youtube.com/embed/OFYlAmcTKOg?si=QlnUeddIGbd-MMnm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-         </div>
-         <div class="vidéo_trailer_div">
-           <iframe width="560" height="315" src="https://www.youtube.com/embed/YQ2mYyeIPbo?si=oU5aBfuIVPANHjtd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-          </div>
-         <div class="vidéo_trailer_div">
-          <iframe width="560" height="315" src="https://www.youtube.com/embed/NQiMxhFGTtY?si=7hkjaiUKKPerD-g7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-          </div>
-          <div class="vidéo_trailer_div">
-            <iframe width="560" height="315" src="https://www.youtube.com/embed/8nbN9v-wFFk?si=wGO-2Opt780ITAV7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-          </div>
-        </div>
-
-
-      </div>
-      <div>
-        <div>
-          <h2 class="perso_text lobster-two-bold">Cartes</h2>
-        </div>
-        <div class="alignement_carte">
-          <div class="taille_div_carte_S">
-            <img
-              src="Imagesjeu/sylvarantmap.gif"
-              alt="Carte Sylvarant"
-              class="Carte_S"
-            />
-          </div>
-          <div class="taille_div_carte_T">
-            <img
-              src="Imagesjeu/tetheallamap.gif"
-              alt="Carte Tesséha'lla"
-              class="Carte_T"
-            />
-          </div>
-        </div>
-      </div>
-
-      <div>
-        <div>
-          <h2 class="perso_text lobster-two-bold">Personnages</h2>
-        </div>
-
-        <div>
-          <div class="alignement_perso">
-            <div class="taille_div imgage_rétrécissement">
+          <div class="images_présentation">
+            <div class="bandai_div">
               <img
-                src="Imagesjeu/LLOYD RECADRE.png"
-                alt="Loyd Irving"
-                width=" 100%"
-                class="image_perso image_gris"
+                src="Imagesjeu/bandai_namco_logo_freelogovectors.net_.png"
+                alt="logo Bandai Namco"
+                class="bandai"
               />
-              <h3 class="perso_nom lobster-two-regular-italic">Lloyd Irving</h3>
+            </div>
+            <div class="Icon_div">
+              <img src="Imagesjeu/ICON 2.png"alt="ICONS" class="Icon" />
             </div>
 
-            <div class="taille_div imgage_rétrécissement">
+            <div class="consoles_div">
               <img
-                src="Imagesjeu/colette recadre.png"
-                alt="Colette Brunel"
-                width="100%"
-                class="image_perso image_gris"
+                src="Imagesjeu/logo consoles.png"
+                alt="Consoles"
+                class="consoles"
               />
-              <h3 class="perso_nom lobster-two-regular-italic">
-                Colette Brunel
+            </div>
+          </div>
+        </div>
+        <div class="div_taille_résumé">
+          <div>
+            <h2 class="perso_text lobster-two-bold">Résumé</h2>
+          </div>
+          <div>
+            <div class="div_texte">
+              <h3 class="text_résumé_centrage texte2 lobster-two-regular">
+                Le monde de Sylvarant connaît une lente agonie : la Mana, source
+                d'énergie essentielle à la vie comme à la magie, se tarit
+                inexorablement.
               </h3>
             </div>
-
-            <div class="taille_div imgage_rétrécissement">
-              <img
-                src="Imagesjeu/genis recadre copie.png"
-                alt="Genis Sage"
-                width="100%"
-                class="image_perso image_gris"
-              />
-              <h3 class="perso_nom lobster-two-regular-italic">Genis Sage</h3>
-            </div>
-          </div>
-
-          <div class="alignement_perso">
-            <div class="taille_div imgage_rétrécissement">
-              <img
-                src="Imagesjeu/raine recarde 3.png"
-                alt=" Raine Sage"
-                width="100%"
-                class="image_perso image_gris"
-              />
-              <h3 class="perso_nom lobster-two-regular-italic">Raine Sage</h3>
-            </div>
-
-            <div class="taille_div imgage_rétrécissement">
-              <img
-                src="Imagesjeu/kratos aurion copie 2.png"
-                alt=" Kratos Aurion"
-                width="100%"
-                class="image_perso image_gris"
-              />
-              <h3 class="perso_nom lobster-two-regular-italic">
-                Kratos Aurion
+            <div class="div_texte">
+              <h3 class="text_résumé_centrage texte2 lobster-two-regular">
+                Alors que le peuple endure les affres de la famine et de la
+                misère, tous les regards se tournent vers l'Élue, seule capable
+                d'inverser cette tragique destinée en accomplissant le Voyage de
+                la Régénération du Monde.
               </h3>
             </div>
-
-            <div class="taille_div imgage_rétrécissement">
-              <img
-                src="Imagesjeu/SHEENA RECADRE copie 3.png"
-                alt="Sheena Fujibayashi"
-                width="100%"
-                class="image_perso image_gris"
-              />
-              <h3 class="perso_sheena lobster-two-regular-italic">
-                Sheena Fujibayashi
+            <div class="div_texte">
+              <h3 class="text_résumé_centrage texte2 lobster-two-regular">
+                Désignés pour aider l'Élue à éveiller les Invocations, Lloyd
+                Irving et ses amis vont bientôt découvrir que leurs actes vont
+                également influencer le destin d'un autre monde…
               </h3>
             </div>
           </div>
-
-          <div class="alignement_perso">
-            <div class="taille_div imgage_rétrécissement">
-              <img
-                src="Imagesjeu/zelos copie 2.png"
-                alt="Zélos Wilder"
-                width="100%"
-                class="image_perso image_gris"
-              />
-              <h3 class="perso_nom lobster-two-regular-italic">Zélos Wilder</h3>
+        </div>
+        <div class="div_taille_trailer" >
+          <div>
+            <h2 class="perso_text lobster-two-bold"> Trailer </h2>
+          </div>
+          <div class="grande_div_trailer">
+            <div class="vidéo_trailer_div">
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/OFYlAmcTKOg?si=QlnUeddIGbd-MMnm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </div>
-
-            <div class="taille_div imgage_rétrécissement">
-              <img
-                src="Imagesjeu/presea.png"
-                alt="Préséa Combatir"
-                width="100%"
-                class="image_perso image_gris"
-              />
-              <h3 class="perso_nom lobster-two-regular-italic">
-                Préséa Combatir
-              </h3>
+            <div class="vidéo_trailer_div">
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/YQ2mYyeIPbo?si=oU5aBfuIVPANHjtd" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
             </div>
+            <div class="vidéo_trailer_div">
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/NQiMxhFGTtY?si=7hkjaiUKKPerD-g7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div class="vidéo_trailer_div">
+              <iframe width="560" height="315" src="https://www.youtube.com/embed/8nbN9v-wFFk?si=wGO-2Opt780ITAV7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+          </div>
 
-            <div class="taille_div imgage_rétrécissement">
+
+        </div>
+        <div>
+          <div>
+            <h2 class="perso_text lobster-two-bold">Cartes</h2>
+          </div>
+          <div class="alignement_carte">
+            <div class="taille_div_carte_S">
               <img
-                src="Imagesjeu/REGAL copie.png"
-                alt="Préséa Combatir"
-                width="100%"
-                class="image_perso image_gris"
+                src="Imagesjeu/sylvarantmap.gif"
+                alt="Carte Sylvarant"
+                class="Carte_S"
               />
-              <h3 class="perso_nom lobster-two-regular-italic">Régal Bryant</h3>
+            </div>
+            <div class="taille_div_carte_T">
+              <img
+                src="Imagesjeu/tetheallamap.gif"
+                alt="Carte Tesséha'lla"
+                class="Carte_T"
+              />
             </div>
           </div>
         </div>
-      </div>
-
-      <div>
-        <div>
-          <h2 class="perso_text lobster-two-bold">Opening</h2>
-        </div>
 
         <div>
-          <ol class="alignement_vidéo">
-            <div>
-              <li>
-                <h3 class=" Titre_vidéo lobster-two-regular">
-                  Starry Heavens
+          <div>
+            <h2 class="perso_text lobster-two-bold">Personnages</h2>
+          </div>
+
+          <div>
+            <div class="alignement_perso">
+              <div class="taille_div imgage_rétrécissement">
+                <img
+                  src="Imagesjeu/LLOYD RECADRE.png"
+                  alt="Loyd Irving"
+                  width=" 100%"
+                  class="image_perso image_gris"
+                />
+                <h3 class="perso_nom lobster-two-regular-italic">Lloyd Irving</h3>
+              </div>
+
+              <div class="taille_div imgage_rétrécissement">
+                <img
+                  src="Imagesjeu/colette recadre.png"
+                  alt="Colette Brunel"
+                  width="100%"
+                  class="image_perso image_gris"
+                />
+                <h3 class="perso_nom lobster-two-regular-italic">
+                  Colette Brunel
                 </h3>
-              </li>
-            <iframe
-             width="560"
-             height="315"
-             src="https://www.youtube.com/embed/qAQUparDhtg?si=itMoWSlGeypGFXv1"
-             title="YouTube video player"
-             frameborder="0"
-             allow="
-               accelerometer;
-               autoplay;
-               clipboard-write;
-               encrypted-media;
-               gyroscope;
-               picture-in-picture;
-               web-share;
-             "
-             referrerpolicy="strict-origin-when-cross-origin"
-             allowfullscreen
-             >
-            </iframe>
+              </div>
+
+              <div class="taille_div imgage_rétrécissement">
+                <img
+                  src="Imagesjeu/genis recadre copie.png"
+                  alt="Genis Sage"  
+                  width="100%"
+                  class="image_perso image_gris"
+                />
+                <h3 class="perso_nom lobster-two-regular-italic">Genis Sage</h3>
+              </div>
             </div>
 
-            <div>
-              <li>
-                <h3 class="Titre_vidéo lobster-two-regular">
-                  Soshite Boku ni Dekiru Koto
+            <div class="alignement_perso">
+              <div class="taille_div imgage_rétrécissement">
+                <img
+                  src="Imagesjeu/raine recarde 3.png"
+                  alt=" Raine Sage"
+                  width="100%"
+                  class="image_perso image_gris"
+                />
+                <h3 class="perso_nom lobster-two-regular-italic">Raine Sage</h3>
+              </div>
+
+              <div class="taille_div imgage_rétrécissement">
+                <img
+                  src="Imagesjeu/kratos aurion copie 2.png"
+                  alt=" Kratos Aurion"
+                  width="100%"
+                  class="image_perso image_gris"
+                />
+                <h3 class="perso_nom lobster-two-regular-italic">
+                  Kratos Aurion
                 </h3>
-              </li>
-              <iframe
-               width="560"
-             height="315"
-             src="https://www.youtube.com/embed/nS6w3Kj3yfM?si=Rgzomn73WHQye9dG"
-             title="YouTube video player"
-             frameborder="0"
-             allow="
-               accelerometer;
-               autoplay;
-               clipboard-write;
-               encrypted-media;
-               gyroscope;
-               picture-in-picture;
-               web-share;
-              "
-             referrerpolicy="strict-origin-when-cross-origin"
-             allowfullscreen
-              >
-            </iframe>
+              </div>
+
+              <div class="taille_div imgage_rétrécissement">
+                <img
+                  src="Imagesjeu/SHEENA RECADRE copie 3.png"
+                  alt="Sheena Fujibayashi"
+                  width="100%"
+                  class="image_perso image_gris"
+                />
+                <h3 class="perso_sheena lobster-two-regular-italic">
+                  Sheena Fujibayashi
+                </h3>
+              </div>
             </div>
-          </ol>
+
+            <div class="alignement_perso">
+              <div class="taille_div imgage_rétrécissement">
+                <img
+                  src="Imagesjeu/zelos copie 2.png"
+                  alt="Zélos Wilder"
+                  width="100%"
+                  class="image_perso image_gris"
+                />
+                <h3 class="perso_nom lobster-two-regular-italic">Zélos Wilder</h3>
+              </div>
+
+              <div class="taille_div imgage_rétrécissement">
+                <img
+                  src="Imagesjeu/presea.png"
+                  alt="Préséa Combatir"
+                  width="100%"
+                  class="image_perso image_gris"
+                />
+                <h3 class="perso_nom lobster-two-regular-italic">
+                  Préséa Combatir
+                </h3>
+              </div>
+
+              <div class="taille_div imgage_rétrécissement">
+                <img
+                  src="Imagesjeu/REGAL copie.png"
+                  alt="Préséa Combatir"
+                  width="100%"
+                  class="image_perso image_gris"
+                />
+                <h3 class="perso_nom lobster-two-regular-italic">Régal Bryant</h3>
+              </div>
+            </div>
+          </div>
         </div>
-     
-          
-          
+
+        <div>
+          <div>
+            <h2 class="perso_text lobster-two-bold">Opening</h2>
+          </div>
+
+          <div>
+            <ol class="alignement_vidéo">
+              <div>
+                <li>
+                  <h3 class=" Titre_vidéo lobster-two-regular">
+                    Starry Heavens
+                  </h3>
+                </li>
+                <iframe
+                  width="560"
+                  height="315"
+                  src="https://www.youtube.com/embed/qAQUparDhtg?si=itMoWSlGeypGFXv1"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="
+                    accelerometer;
+                    autoplay;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                >
+                </iframe>
+              </div>
+
+              <div>
+                <li>
+                  <h3 class="Titre_vidéo lobster-two-regular">
+                    Soshite Boku ni Dekiru Koto
+                  </h3>
+                </li>
+                <iframe
+                  width="560"
+                  height="315"
+                  src="https://www.youtube.com/embed/nS6w3Kj3yfM?si=Rgzomn73WHQye9dG"
+                  title="YouTube video player"
+                  frameborder="0"
+                  allow="
+                    accelerometer;
+                    autoplay;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allowfullscreen
+                >
+                </iframe>
+              </div>
+            </ol>
+          </div>
+
+
+
         </div>
-      </div>
 
       <div>
         <div>
           <h2 class="perso_text lobster-two-bold">Images du jeu</h2>
         </div>
         <div class="grande_div_images">
-        <div class="images_jeu_div">
-          <img src="Imagesjeu/Combat TOS 1.png" alt="img combat" class="image_jeu_taille">
-        </div>
-        <div class="images_jeu_div"> 
-          <img src="Imagesjeu/TOSVILLE 1.jpg" alt="img ville " class="image_jeu_taille">
-        </div>
-        <div class="images_jeu_div">
-          <img src="Imagesjeu/TOSCOMBAT2.avif" alt="img combat" class="image_jeu_taille">
-        </div>
-        <div class="images_jeu_div">
-          <img src="Imagesjeu/TOSVILLE2.jpg" alt="img ville" class="image_jeu_taille">
-        </div>
-        <div class="images_jeu_div">
-          <img src="Imagesjeu/TOSVILLE3.jpg" alt="img ville" class="image_jeu_taille">
-        </div>
-        <div class="images_jeu_div">
-          <img src="Imagesjeu/TOSVILLE5.jpg" alt="img ville" class="image_jeu_taille">
-        </div>
-        <div class="images_jeu_div">
-          <img src="Imagesjeu/TOSINTERFACE.avif" alt="img interface" class="image_jeu_taille">
-        </div>
-        <div class="images_jeu_div">
-          <img src="Imagesjeu/TOSINTERFACE2.avif" alt="img interface" class="image_jeu_taille">
-        </div>
-        <div class="images_jeu_div">
-          <img src="Imagesjeu/TOSCARTEMARCHER.webp" alt="img déplacement" class="image_jeu_taille">
-        </div>
-        <div class="images_jeu_div">
-          <img src="Imagesjeu/TOSMAISON.jpg" alt="maison lloyd" class="image_jeu_taille">
-        </div>
-        <div class="images_jeu_div">
-          <img src="Imagesjeu/TOSPTEROLAN.webp" alt="pteroplan" class="image_jeu_taille">
-        </div>
-        <div class="images_jeu_div">
-          <img src="Imagesjeu/Tales-of-Symphonia-Remastered_20230210231326-scaled.webp" alt="temple de martel" class="image_jeu_taille">
-        </div>
+          
+          <div class="images_jeu_div">
+            <img src="Imagesjeu/Combat TOS 1.png" alt="img combat" class="image_jeu_taille">
+          </div>
+
+          <div class="images_jeu_div"> 
+            <img src="Imagesjeu/TOSVILLE 1.jpg" alt="img ville " class="image_jeu_taille">
+          </div>
+
+          <div class="images_jeu_div">
+            <img src="Imagesjeu/TOSCOMBAT2.avif" alt="img combat" class="image_jeu_taille">
+          </div>
+
+          <div class="images_jeu_div">
+            <img src="Imagesjeu/TOSVILLE2.jpg" alt="img ville" class="image_jeu_taille">
+          </div>
+
+          <div class="images_jeu_div">
+            <img src="Imagesjeu/TOSVILLE3.jpg" alt="img ville" class="image_jeu_taille">
+          </div>
+          <div class="images_jeu_div">
+            <img src="Imagesjeu/TOSVILLE5.jpg" alt="img ville" class="image_jeu_taille">
+          </div>
+          <div class="images_jeu_div">
+            <img src="Imagesjeu/TOSINTERFACE.avif" alt="img interface" class="image_jeu_taille">
+          </div>
+          <div class="images_jeu_div">
+            <img src="Imagesjeu/TOSINTERFACE2.avif" alt="img interface" class="image_jeu_taille">
+          </div>
+          <div class="images_jeu_div">
+            <img src="Imagesjeu/TOSCARTEMARCHER.webp" alt="img déplacement" class="image_jeu_taille">
+          </div>
+          <div class="images_jeu_div">
+            <img src="Imagesjeu/TOSMAISON.jpg" alt="maison lloyd" class="image_jeu_taille">
+          </div>
+          <div class="images_jeu_div">
+            <img src="Imagesjeu/TOSPTEROLAN.webp" alt="pteroplan" class="image_jeu_taille">
+          </div>
+          <div class="images_jeu_div">
+            <img src="Imagesjeu/Tales-of-Symphonia-Remastered_20230210231326-scaled.webp" alt="temple de martel" class="image_jeu_taille">
+          </div>
         </div>
       </div>
-    </main>
 
     <footer class="Footer_margin">
       <ul>
         <li>
-      <div>
-        <a href="https://fr.bandainamcoent.eu/tales-of/tales-of-symphonia" class="lobster-two-regular-italic"> Site Bandai Namco Tales of Symphonia</a>
-      </div>
-      </li>
-      <li>
-      <div>
-        <a href="https://fr.bandainamcoent.eu/tales-of" class="lobster-two-regular-italic"> Site Bandai Namco Tales of</a>
-      </div>
-      </li>
-      <div class="bandeau_fin">
-       <img src="Imagesjeu/TALES OF BAS copie 1.png" alt="image tales of symphonia">
-      </div>
+          <div>
+            <a href="https://fr.bandainamcoent.eu/tales-of/tales-of-symphonia" class="lobster-two-regular-italic"> Site Bandai Namco Tales of Symphonia</a>
+          </div>
+        </li>
+        <li>
+          <div>
+            <a href="https://fr.bandainamcoent.eu/tales-of" class="lobster-two-regular-italic"> Site Bandai Namco Tales of</a>
+          </div>
+        </li>
+        <div class="bandeau_fin">
+          <img src="Imagesjeu/TALES OF BAS copie 1.png" alt="image tales of symphonia">
+        </div>
       </ul>
     </footer>
+    </div>
+    </div>
+    <div class="vue" id="Carte">
+      <div>
+        <h2 class="perso_text lobster-two-bold">Jeu de Cartes</h2>
+      
+        
+       <div>
+
+      <table style="border-collapse: collapse; font-family: Arial, sans-serif;">
+  <tbody>
+    <tr>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <div id="Lloyd" class="taille_div_carte_combat2 image_perso image_gris">
+               <img src="Imagesjeu/lloyd attaque.png" alt="Image Loyd attaque"
+               width="100%">
+        </div>
+      </td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <div id="Colette" class="taille_div_carte_combat2 image_perso image_gris"> 
+              <img src="Imagesjeu/Colette Attaque.webp" alt="Image Colette attaque"
+              width="93%">
+           </div>
+      </td>
+      <td colspan="3 " style="border: 1px solid; padding: 4px;">
+        <div id="Genis" class="taille_div_carte_combat2 image_perso image_gris">
+              <img src="Imagesjeu/Image genis attaque.webp" alt="Image Genis attaque"
+              width="100%">
+           </div>
+      </td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <div id="Raine" class="taille_div_carte_combat2 image_perso image_gris">
+              <img src="Imagesjeu/raine combat.webp" alt="Image Raine combat"
+              width="100%">
+           </div>
+      </td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <div id="Kratos" class="taille_div_carte_combat2 image_perso image_gris" > 
+              <img src="Imagesjeu/kratos combat.png" alt="Image Kratos combat"
+              width="100%">
+           </div>
+          </td>
+      <td colspan="3" rowspan="11" style="border: 1px solid; min-width: 300px;">
+        <div id="Yggdrasil" class="taille_div_boss image_perso image_gris">
+             <img src="Imagesjeu/yggdrasil combat.png" alt="Image Yggdrasil combat"
+              width="100%" class="shake-img">
+           </div>
+          
+      </td>
+    </tr>
+    <tr>
+      <div class= "div_tableau" >
+       <td style="border: 1px solid; padding: 4px;">PV</td>
+       <td style="border: 1px solid; padding: 4px;" id="PVLloyd">6</td>
+       <td style="border: 1px solid; padding: 4px;" id="PVmaxLloyd">/6</td>
+     </div>
+      <td style="border: 1px solid; padding: 4px;">PV</td>
+      <td style="border: 1px solid; padding: 4px;" id="PVColette">4</td>
+      <td style="border: 1px solid; padding: 4px;" id="PVmaxColette">/4</td>
+      <td style="border: 1px solid; padding: 4px;">PV</td>
+      <td style="border: 1px solid; padding: 4px;" id="PVGenis">3</td>
+      <td style="border: 1px solid; padding: 4px;" id="PVmaxGenis">/3</td>
+      <td style="border: 1px solid; padding: 4px;">PV</td>
+      <td style="border: 1px solid; padding: 4px;" id="PVRaine">3</td>
+      <td style="border: 1px solid; padding: 4px;" id="PVmaxRaine">/3</td>
+      <td style="border: 1px solid; padding: 4px;">PV</td>
+      <td style="border: 1px solid; padding: 4px;" id="PVKratos">6</td>
+      <td style="border: 1px solid; padding: 4px;" id="PVmaxKratos">/6</td>
+
+
+    </tr>
+
+    <tr>
+      <td style="border: 1px solid; padding: 4px;">PM</td>
+      <td style="border: 1px solid; padding: 4px;" id="PMLloyd">10</td>
+      <td style="border: 1px solid; padding: 4px;" id="PMmaxLloyd">/10</td>
+      <td style="border: 1px solid; padding: 4px;">PM</td>
+      <td style="border: 1px solid; padding: 4px;" id="PMColette">1</td>
+      <td style="border: 1px solid; padding: 4px;" id="PMmaxColette">/1</td>
+      <td style="border: 1px solid; padding: 4px;">PM</td>
+      <td style="border: 1px solid; padding: 4px;" id="PMGenis">3</td>
+      <td style="border: 1px solid; padding: 4px;" id="PMmaxGenis">/3</td>
+      <td style="border: 1px solid; padding: 4px;">PM</td>
+      <td style="border: 1px solid; padding: 4px;" id="PMRaine">3</td>
+      <td style="border: 1px solid; padding: 4px;" id="PMmaxRaine">/3</td>
+      <td style="border: 1px solid; padding: 4px;">PM</td>
+      <td style="border: 1px solid; padding: 4px;" id="PMKratos">2</td>
+      <td style="border: 1px solid; padding: 4px;" id="PMmaxKratos">/2</td>
+
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <button id="Lloyd_attack"> Attaque = 3</button>
+      </td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <button id="Colette_attack"> Attaque = 2</button>
+      </td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <button id="Genis_attack"> Attaque = 1</button>
+
+      </td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <button id="Raine_attack"> Attaque = 2</button>
+      </td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <button id="Kratos_attack"> Attaque = 3</button>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <button id="Lloyd_attack_magie"> Attaque Magique = 5</button>
+      </td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <button id="Colette_attack_magie" class="taille_gros_button" title = "mais passe son tour après. Si le perso est attaqué par l'enemi, la magie est annulée "> Attaque magique = 7 
+        
+        </button>
+      </td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <button id= "Genis_attack_magie" class="taille_gros_button" title="mais passe son tour après.
+          Si le perso est attaqué par l'enemi, la magie est annulée"> Attaque magique = 10
+        </button>
+      </td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;" title="Donne 2 PV à tous les joueurs mais passe son tour après.
+          Si le perso est attaqué par l'enemi, la magie est annulée">
+        <button id="Raine_soin_multi"> Soin multi = 2 </button>
+      </td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;" title=" Donne 3 PV à un allié, mais passe son tour après.
+          Si le perso est attaqué par l'enemi, la magie est annulée">
+        <button id="Kratos_soin"> Soin = 5  </button>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">X</td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">X</td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">X</td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;"title=" Ressuscite un allié mort, mais passe son tour après.
+          Si le perso est attaqué par l'enemi, la magie est annulée">
+        <button id="Raine_Resurection"> Résurection  </button>
+      </td>
+      </td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">X</td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <div id="Sheena" class="taille_div_carte_combat2 image_perso image_gris">
+              <img src="Imagesjeu/sheena combat.png" alt="Image Sheena combat"
+              width="100%">
+           </div>
+      </td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <div id="Zelos" class="taille_div_carte_combat2 image_perso image_gris"> 
+             <img src="Imagesjeu/zelos combat 2.webp" alt="Image Zelos combat"
+              width="100%">
+           </div>
+      </td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <div class="taille_div_carte_combat2 image_perso image_gris">
+             <img id="Presea" src="Imagesjeu/presea combat.png" alt="Image Presea combat"
+              width="100%">
+           </div>
+      </td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;"> 
+        <div id="Regal" class="taille_div_carte_combat2 image_perso image_gris"> 
+             <img src="Imagesjeu/regal combat.webp" alt="Image Regal combat"
+              width="100%">
+           </div></td>
+      <td colspan="3" rowspan="6" style="border: 1px solid;"></td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid; padding: 4px;">PV</td>
+      <td style="border: 1px solid; padding: 4px;" id="PVSheena">4</td>
+      <td style="border: 1px solid; padding: 4px;" id="PVmaxSheena">/4</td>
+      <td style="border: 1px solid; padding: 4px;">PV</td>
+      <td style="border: 1px solid; padding: 4px;" id="PVZelos">6</td>
+      <td style="border: 1px solid; padding: 4px;" id="PVmaxZelos">/6</td>
+      <td style="border: 1px solid; padding: 4px;">PV</td>
+      <td style="border: 1px solid; padding: 4px;" id="PVPresea">5</td>
+      <td style="border: 1px solid; padding: 4px;" id="PVmaxPresea">/5</td>
+      <td style="border: 1px solid; padding: 4px;">PV</td>
+      <td style="border: 1px solid; padding: 4px;" id="PVRegal">4</td>
+      <td style="border: 1px solid; padding: 4px;" id="PVmaxRegal">/8</td>
+    </tr>
+    <tr>
+      <td style="border: 1px solid; padding: 4px;">PM</td>
+      <td style="border: 1px solid; padding: 4px;" id="PMSheena">2</td>
+      <td style="border: 1px solid; padding: 4px;" id="PMmaxSheena">/2</td>
+      <td style="border: 1px solid; padding: 4px;">PM</td>
+      <td style="border: 1px solid; padding: 4px;" id="PMZelos">2</td>
+      <td style="border: 1px solid; padding: 4px;" id="PMmaxZelos">/2</td>
+      <td style="border: 1px solid; padding: 4px;">PM</td>
+      <td style="border: 1px solid; padding: 4px;" id="PMPresea">10</td>
+      <td style="border: 1px solid; padding: 4px;" id="PMmaxPresea">/10</td>
+      <td style="border: 1px solid; padding: 4px;">PM</td>
+      <td style="border: 1px solid; padding: 4px;" id="PMRegal">10</td>
+      <td style="border: 1px solid; padding: 4px;" id="PMmaxRegal">/10</td>  
+    <tr>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <button id="Sheena_attack"> Attaque = 2</button>
+      </td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <button id="Zelos_attack"> Attaque = 3</button>
+      </td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <button id="Presea_attack"> Attaque = 4</button>
+      </td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <button id="Regal_attack"> Attaque = 3</button>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid; padding: 4px;" title = "mais passe son tour après
+          si le perso est attaqué par l'enemi, l'invocation est annulée ">
+        <button class="taille_gros_button" id="Sheena_Invocation">
+          Invocation = 15
+        </button>
+      </td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <button id="Zelos_attack_magie"> 
+           Attaque Magique = 7
+        </button>
+      </td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <button id="Presea_attack_magie"> Attaque Magique = 6 </button>
+      </td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <button id="Regal_attack_magie"> Attaque Magique = 5 </button>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">X</td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">X</td>
+      </td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">X</td>
+      <td colspan="3" style="border: 1px solid; padding: 4px;">
+        <button id="Regal_soin_rapide"> Soin rapide = 3 </button>
+      </td>
+       <td style="border: 1px solid; padding: 4px;">PV</td>
+       <td style="border: 1px solid; padding: 4px;" id="PVYggdrasil">40</td>
+       <td style="border: 1px solid; padding: 4px;" id="PVmaxYggdrasil">/40</td> 
+    </tr>
+  </tbody>
+</table>
+
+    </div>
+    </div>
+    </main>
+    <script src="main.js"></script>
   </body>
 </html>
