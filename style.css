@@ -1,5 +1,69 @@
-* {
+@keyframes trembler {
+  0% {transform: translate(0,0) rotate(0deg);}
+  25% {transform: translate(-5px,5px) rotate(-2deg);}
+  50% {transform: translate(5px,-5px) rotate(-2deg);}
+  75% {transform: translate(-5px,-5px) rotate(-2deg);}
+  100% {transform: translate(0,0) rotate(0deg);}
+}
+
+.shake-img {
+  animation: trembler 1.5s ease-in-out infinite alternate;
+  animation-duration: 1.5s;
+  animation-iteration-count: infinite;
+  animation-direction: alternate;
+}
+
+@keyframes clignotementFondRougeEtNoir {
+  0%  { background-color: black; opacity: 1;}
+  50% { background-color: red; opacity: 1; }
+  100% {background-color: black; opacity: 1;}
+}
+
+.fond-clignotant-rouge-et-noir {
+  animation-name: clignotementFondRougeEtNoir;
+  animation-duration: 0.5s;
+  animation-iteration-count: 5;
+}
+
+@keyframes clignotementFondRougeEtBisque {
+  0%  { background-color: bisque; opacity: 1;}
+  50% { background-color: red; opacity: 1; }
+  100% {background-color: bisque; opacity: 1;}
+}
+
+.fond-clignotant-rouge-et-bisque {
+  animation-name: clignotementFondRougeEtBisque;
+  animation-duration: 0.5s;
+  animation-iteration-count: 5;
+}
+
+@keyframes clignotementFondRougeEtBleu {
+  0%  { background-color: blue; opacity: 1;}
+  50% { background-color: red; opacity: 1; }
+  100% {background-color: blue; opacity: 1;}
+}
+
+.fond-clignotant-rouge-et-bleu {
+  animation-name: clignotementFondRougeEtBleu;
+  animation-duration: 0.5s;
+  animation-iteration-count: 5;
+}
+
+@keyframes clignotementFondRougeEtGris {
+  0%  { background-color: grey; opacity: 1;}
+  50% { background-color: red; opacity: 1; }
+  100% {background-color: grey; opacity: 1;}
+}
+
+.fond-clignotant-rouge-et-gris {
+  animation-name: clignotementFondRougeEtGris;
+  animation-duration: 0.5s;
+  animation-iteration-count: 5;
+}
+
+.body-style {
   background-color: bisque;
+  color: black;
 }
 
 .logo {
@@ -120,11 +184,9 @@
 
 .image_gris {
   filter: none;
-  background-color: bisque;
 }
 
 .image_gris:active {
-  background-color: bisque;
   filter: grayscale(1);
 }
 
@@ -158,7 +220,9 @@
 }
 
 .bandai_div {
+  background-color: white;
   width: 255px;
+  height: 100px;
 }
 
 .Icon {
@@ -200,10 +264,6 @@
   font-style: italic;
 }
 
-*{
-  @media screen and (max-width :350px)
-
-}
 
 .Titre_vidéo{
     font-size:200%;
@@ -270,4 +330,47 @@
     justify-content: center;
     justify-content: space-evenly;
     flex-wrap: wrap;
+}
+
+.vue:not(.active) {
+  display: none;
+}
+
+.taille_image_combat{
+  display: flex;
+  justify-content: center;
+
+}
+
+.alignement_carte{
+  display: flex;
+  flex-direction: row;
+  margin: 3px;
+  justify-content: space-around;
+}
+
+.taille_div_carte_combat{
+  width: 172px;
+  height: 225px;
+  border: 2px solid brown;
+
+}
+
+.taille_div_carte_combat2{
+  width: 144px;
+  height: 202px;
+  border: 2px solid brown;
+}
+
+.taille_gros_button{
+  width: 144px
+}
+
+.taille_div_boss{
+  width: 302px;
+  border: 2px solid brown;
+}
+
+.div_tableau{
+  width: 144px;
 }
